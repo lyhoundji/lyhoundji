@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/lyhoundji">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2f81f7&fontSize=54&height=90&width=1050&text=Bonjour%2C%20je%20suis%20Lynda%20HOUNDJI" alt="Hey, je suis Lynda HOUNDJI" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2f81f7&fontSize=40&height=90&width=1050&text=Hey%2C%20je%20suis%20Lynda%20HOUNDJI" alt="Hey, je suis Lynda HOUNDJI" />
   </a>
 </p>
 
@@ -66,8 +66,7 @@
 ### Graphique des contributions
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lyhoundji&bg_color=00000000&color=2f81f7&line=2f81f7&point=1f2328&area=true&hide_border=true" alt="activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lyhoundji&bg_color=00000000&color=5b6573&line=2f81f7&point=1f2328&area=true&hide_border=true" alt="activity graph" />
 </p>
 
----
-<p align="center"><i>Depuis <a href="https://github.com/lyhoundji">lyhoundji</a></i></p>
+
