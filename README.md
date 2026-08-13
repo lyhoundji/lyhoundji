@@ -66,4 +66,9 @@
   <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=lyhoundji&show_icons=true&theme=default&title_color=2f81f7&icon_color=2f81f7&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
 </p>
 
+### Graphe de contribution
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=lyhoundji&bg_color=00000000&color=2f81f7&line=2f81f7&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+</p>
 
