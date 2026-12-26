@@ -11,7 +11,7 @@
 
 ### À propos de moi
 
-Étudiante en Master 1 MIAGE à l'Université de Rennes, je me spécialise en **DAta et Business Intelligence (DABI)** et je recherche une **alternance en Analyse de Données** pour septembre 2026.
+Étudiante en Master 1 MIAGE à l'Université de Rennes, je me spécialise en **DAta et Business Intelligence (DABI)** et je recherche une **alternance en Analyse de Données** pour septembre 2027.
 
 • &nbsp;Je travaille actuellement sur [**mon portfolio**](https://github.com/lyhoundji/Portfolio)  
 • &nbsp;Je suis actuellement en cours d'obtention du **Certificat Professionnel Google Data Analytics**  
